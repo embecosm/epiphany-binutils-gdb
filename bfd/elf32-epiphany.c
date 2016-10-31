@@ -605,7 +605,6 @@ epiphany_elf_relocate_section (bfd *output_bfd ATTRIBUTE_UNUSED,
 #define elf_backend_rela_normal			1
 #define elf_backend_relocate_section		epiphany_elf_relocate_section
 
-#define elf_symbol_leading_char			'_'
 #define bfd_elf32_bfd_reloc_type_lookup		epiphany_reloc_type_lookup
 #define bfd_elf32_bfd_reloc_name_lookup		epiphany_reloc_name_lookup
 #define bfd_elf32_bfd_relax_section		epiphany_elf_relax_section
