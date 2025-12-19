@@ -498,7 +498,7 @@ case "${targ}" in
 
   epiphany-*-*)
     targ_defvec=epiphany_elf32_vec
-    targ_underscore=yes
+    targ_underscore=no
     ;;
 
   fido-*-elf* )
